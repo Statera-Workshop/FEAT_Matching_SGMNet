@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "fm_sgmnet_model.pth",
+      "run": "fm_sgmnet",
+      "sha256": "79c18fbfa470e87871f46306787f000f42d02d9f5b279ff9162e23fbe5017c5c",
+      "mb": 11.1
+    }
+  ]
+}
