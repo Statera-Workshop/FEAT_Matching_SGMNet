@@ -1,0 +1,34 @@
+{
+  "model": "fm_sgmnet_s779",
+  "group": "FEAT",
+  "stage": "S-train",
+  "metric": "match_F1",
+  "value": 0.7816022142590648,
+  "baseline": 0.728832409411075,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.7288
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-30 15:11:44",
+  "extra": {
+    "params": 2751425,
+    "data": "KITTI Object images, synthetic homographies",
+    "light_reimplementation": true,
+    "seed": 779,
+    "bs": 32,
+    "precision": 0.9613463672842141,
+    "mutual_nn_precision": 0.8881907963857953,
+    "gt_matches": 228.00333333333333,
+    "simple_reference": 0.728832409411075,
+    "train_min": 5.0,
+    "peak_vram_gb": 1.2,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 0.8062432089447975,
+  "last10_loss": 0.3118102097014586,
+  "steps": 6000,
+  "gpu_h": 0.084,
+  "end": "2026-12-30 15:16:46"
+}
